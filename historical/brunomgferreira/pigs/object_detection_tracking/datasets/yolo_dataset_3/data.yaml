@@ -1,0 +1,5 @@
+train: /home/up202207863/pigs/yolo/datasets/yolo_dataset_3/train/images
+val: /home/up202207863/pigs/yolo/datasets/yolo_dataset_3/valid/images
+
+nc: 1
+names: ['pig']

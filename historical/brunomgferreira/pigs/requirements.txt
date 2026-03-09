@@ -1,0 +1,7 @@
+imageio[ffmpeg]
+scikit-image
+matplotlib
+opencv-python
+ultralytics
+lap
+pycocotools
